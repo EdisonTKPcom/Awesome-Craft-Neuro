@@ -119,14 +119,14 @@ These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned f
 
 ## BCI hardware
 
-- [FreeEEG32](https://github.com/neuroidss/FreeEEG32-beta) - Open hardware for a 32-channel mobile EEG based on AD777x converters. Last push 2025-11-14. ![Stars](https://img.shields.io/github/stars/neuroidss/FreeEEG32-beta?style=flat-square&label=%E2%AD%90)
+- [FreeEEG32](https://github.com/neuroidss/FreeEEG32-beta) - Open hardware for a 32-channel mobile EEG based on AD777x converters. Last push 2025-11-14. Stale: last push 2025-11-14, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/neuroidss/FreeEEG32-beta?style=flat-square&label=%E2%AD%90)
 - [HackEEG Python client](https://github.com/starcat-io/hackeeg-client-python) - Python client for the HackEEG ADS1299 Arduino shield. ![Stars](https://img.shields.io/github/stars/starcat-io/hackeeg-client-python?style=flat-square&label=%E2%AD%90)
-- [HackEEG shield](https://github.com/starcat-io/hackeeg-shield) - Hardware design files for an ADS1299 Arduino EEG shield. GitHub could not match a standard SPDX licence, and the last push was 2021-06-03. ![Stars](https://img.shields.io/github/stars/starcat-io/hackeeg-shield?style=flat-square&label=%E2%AD%90)
+- [HackEEG shield](https://github.com/starcat-io/hackeeg-shield) - Hardware design files for an ADS1299 Arduino EEG shield. GitHub could not match a standard SPDX licence, and the last push was 2021-06-03. Stale: last push 2021-06-03, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/starcat-io/hackeeg-shield?style=flat-square&label=%E2%AD%90)
 - [Neurosity SDK for JavaScript](https://github.com/neurosity/neurosity-sdk-js) - Official JavaScript SDK for Neurosity headsets. ![Stars](https://img.shields.io/github/stars/neurosity/neurosity-sdk-js?style=flat-square&label=%E2%AD%90)
 - [Neurosity SDK for Python](https://github.com/neurosity/neurosity-sdk-python) - Official Python SDK for Neurosity headsets. ![Stars](https://img.shields.io/github/stars/neurosity/neurosity-sdk-python?style=flat-square&label=%E2%AD%90)
-- [OpenBCI Cyton library](https://github.com/OpenBCI/OpenBCI_Cyton_Library) - Arduino firmware library for the OpenBCI Cyton board. Last push 2025-07-28. ![Stars](https://img.shields.io/github/stars/OpenBCI/OpenBCI_Cyton_Library?style=flat-square&label=%E2%AD%90)
+- [OpenBCI Cyton library](https://github.com/OpenBCI/OpenBCI_Cyton_Library) - Arduino firmware library for the OpenBCI Cyton board. Last push 2025-07-28. Stale: last push 2025-07-28, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/OpenBCI/OpenBCI_Cyton_Library?style=flat-square&label=%E2%AD%90)
 - [OpenBCI GUI](https://github.com/OpenBCI/OpenBCI_GUI) - Cross-platform application for acquiring and visualising data from OpenBCI Cyton and Ganglion boards. ![Stars](https://img.shields.io/github/stars/OpenBCI/OpenBCI_GUI?style=flat-square&label=%E2%AD%90)
-- [Ultracortex](https://github.com/OpenBCI/Ultracortex) - 3D-printable EEG headset files from OpenBCI. Last push 2022-09-29. ![Stars](https://img.shields.io/github/stars/OpenBCI/Ultracortex?style=flat-square&label=%E2%AD%90)
+- [Ultracortex](https://github.com/OpenBCI/Ultracortex) - 3D-printable EEG headset files from OpenBCI. Last push 2022-09-29. Stale: last push 2022-09-29, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/OpenBCI/Ultracortex?style=flat-square&label=%E2%AD%90)
 
 ## Signal acquisition and streaming
 
@@ -158,7 +158,7 @@ These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned f
 - [MountainSort 5](https://github.com/flatironinstitute/mountainsort5) - MountainSort spike-sorting algorithm, version 5, from the Flatiron Institute. ![Stars](https://img.shields.io/github/stars/flatironinstitute/mountainsort5?style=flat-square&label=%E2%AD%90)
 - [Neo](https://github.com/NeuralEnsemble/python-neo) - Python package for representing electrophysiology data and reading many acquisition formats. ![Stars](https://img.shields.io/github/stars/NeuralEnsemble/python-neo?style=flat-square&label=%E2%AD%90)
 - [Open Ephys GUI](https://github.com/open-ephys/plugin-GUI) - Modular software for processing, recording and visualising multichannel electrophysiology. ![Stars](https://img.shields.io/github/stars/open-ephys/plugin-GUI?style=flat-square&label=%E2%AD%90)
-- [Open Ephys Python tools](https://github.com/open-ephys/open-ephys-python-tools) - Python tools for interacting with the Open Ephys GUI and its data formats. Last push 2025-11-07. ![Stars](https://img.shields.io/github/stars/open-ephys/open-ephys-python-tools?style=flat-square&label=%E2%AD%90)
+- [Open Ephys Python tools](https://github.com/open-ephys/open-ephys-python-tools) - Python tools for interacting with the Open Ephys GUI and its data formats. Last push 2025-11-07. Stale: last push 2025-11-07, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/open-ephys/open-ephys-python-tools?style=flat-square&label=%E2%AD%90)
 - [phy](https://github.com/cortex-lab/phy) - Interactive visualisation and manual curation tool for large-scale spike-sorted ephys data. ![Stars](https://img.shields.io/github/stars/cortex-lab/phy?style=flat-square&label=%E2%AD%90)
 - [SpikeGLX](https://github.com/billkarsh/SpikeGLX) - Recording-system GUI widely used with Neuropixels and National Instruments hardware. GitHub could not match a standard SPDX licence. ![Stars](https://img.shields.io/github/stars/billkarsh/SpikeGLX?style=flat-square&label=%E2%AD%90)
 - [SpikeInterface](https://github.com/SpikeInterface/spikeinterface) - Python framework for building flexible spike-sorting pipelines, with wrappers for many sorters. ![Stars](https://img.shields.io/github/stars/SpikeInterface/spikeinterface?style=flat-square&label=%E2%AD%90)
@@ -171,7 +171,7 @@ These badge counts are ESTIMATE tallies of the SPDX identifier GitHub returned f
 - [MetaBCI](https://github.com/TBC-TJU/MetaBCI) - Open-source platform for non-invasive BCI research, led by Tianjin University. ![Stars](https://img.shields.io/github/stars/TBC-TJU/MetaBCI?style=flat-square&label=%E2%AD%90)
 - [MOABB](https://github.com/NeuroTechX/moabb) - Mother of All BCI Benchmarks, a framework for reproducible EEG decoding experiments. ![Stars](https://img.shields.io/github/stars/NeuroTechX/moabb?style=flat-square&label=%E2%AD%90)
 - [pyRiemann](https://github.com/pyRiemann/pyRiemann) - Machine learning for multivariate biosignals using the Riemannian geometry of covariance matrices. ![Stars](https://img.shields.io/github/stars/pyRiemann/pyRiemann?style=flat-square&label=%E2%AD%90)
-- [Timeflux](https://github.com/timeflux/timeflux) - Python framework for real-time biosignal processing and BCI applications. Last push 2024-12-04. ![Stars](https://img.shields.io/github/stars/timeflux/timeflux?style=flat-square&label=%E2%AD%90)
+- [Timeflux](https://github.com/timeflux/timeflux) - Python framework for real-time biosignal processing and BCI applications. Last push 2024-12-04. Stale: last push 2024-12-04, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/timeflux/timeflux?style=flat-square&label=%E2%AD%90)
 
 ## Neural decoding and machine learning
 
